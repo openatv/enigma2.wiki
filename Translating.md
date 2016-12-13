@@ -50,14 +50,6 @@ In case no MO file is created, you can create it form the poedit menu. :
 
 ![2](https://cloud.githubusercontent.com/assets/7928052/20807319/be46d4a0-b7fe-11e6-916a-0880db7325ab.png)
 
-## Tips and tricks
-
-As you might know there are more `Open` based images then just `OpenATV`. 
-For the most parts they use the same files/texts, so you might could be able to (re)use there translation if its more completed. Simply download there PO for your language and update it with the OpenATV Pot file, and compare it.
-However make sure you are crediting the original creator for his work.
-
-Also Poedit provides automatic translation suggestions, but they are not always of good quality.
-
 
 ## Important things to consider while translating.
 
