@@ -6,13 +6,3 @@ Important links :
 * http://www.opena.tv/
 * https://github.com/oe-alliance
 * http://wiki.opena.tv/index.php
-
-
-OpenTV EPG
-SKY 28.2°E (England) SKY 13°E (Italy) Optusc1 156.0 (New Zealand)
-OpenTV EPG is a proprietary format. It is only transmitted on the specific EPG transponder. You must tune to the transponder in order to update your EPG.
-
-The transponders/channels you must zap to:
-SKY UK: Channel name: IEPG Data 1. Satellite: 28.2E Transponder details: DVB-S, 11778, Vertical, 27500 Symbols, FEC 2/3.
-SKY IT: Channel name: Nat Geo. Satellite: 13.0E Transponder details: DVB-S, 11842, Vertical, 27500.
-SKY NZ: Channel name: to follow. Satellite: 156.0E Transponder details: DVB-S, 12438, Horizontal, 27800.
