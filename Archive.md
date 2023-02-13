@@ -1,4 +1,4 @@
-#Translating
+# Translating
 
 OpenATV is an Open Source project, and we welcome community contributions.
 One way to help is translate the Image texts into your local language.
