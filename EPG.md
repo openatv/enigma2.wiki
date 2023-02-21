@@ -12,4 +12,5 @@ SKY NZ: Channel name: to follow. Satellite: 156.0E Transponder details: DVB-S, 1
 
 **# Freesat (28.2e) EPG**
 
-Although the Freesat EPG is on all Freesat channels, it is absorbed at a slow speed. The Freesat home transponder is on 11426 H 27500 2/3. Selecting a channel on this transponder will grab the EPG very quickly.
+Although the Freesat EPG is on all Freesat channels, it is absorbed at a slow speed. The Freesat home transponder is on 
+11426 MHz, Horizontal, 27500, 2/3. Selecting a channel on this transponder will grab the EPG very quickly.
