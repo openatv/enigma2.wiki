@@ -18,4 +18,4 @@ Sky NZ  |???         |156.0°E  |DVB-S |12438 MHz|27800      |Horizontal  |???
 Although the Freesat EPG is available on all Freesat channels, it is absorbed slowly. Selecting a channel on the home transponder will grab the EPG very quickly.
 Provider|Channel name|Satellite|System|Frequency|Symbol Rate|Polarization|FEC
 ---|---|---|---|---|---|---|---
-Freesat |{ Any }     |28.2°.   |DVB-S |11426 MHz|27500      |Horizontal  |2/3
+Freesat |{ Any }     |28.2°    |DVB-S |11426 MHz|27500      |Horizontal  |2/3
